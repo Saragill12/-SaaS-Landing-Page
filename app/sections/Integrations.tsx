@@ -6,7 +6,7 @@ import slackIcon from '@/app/assets/images/slack-logo.svg'
 import relumeIcon from '@/app/assets/images/relume-logo.svg'
 import framerIcon from '@/app/assets/images/framer-logo.svg'
 import gitHubIcon from '@/app/assets/images/github-logo.svg'
-import IntegrationsColumn from "@/app/compoents/IntegrationsColumn";
+import IntegrationColumn from "@/app/compoents/IntegrationsColumn";
 const integrations = [
     { name: "Figma", icon: figmaIcon, description: "Figma is a collaborative interface design tool." },
     { name: "Notion", icon: notionIcon, description: "Notion is an all-in-one workspace for notes and docs." },
@@ -29,8 +29,9 @@ export default function Integrations() {
 </div>
 <div>
 <div className="h-[400px] lg:h-[800px] lg:mt-0 mt-8 overflow-hidden grid md:grid-cols-2 gap-4 [mask-image:linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent)]">
-<IntegrationsColumn integrations={integrations}/>
-<IntegrationsColumn integrations={integrations.slice().reverse()} className="hidden md-flex"/>
+<IntegrationColumn integrations={integrations}/>
+<IntegrationColumn integrations={integrations.slice().reverse()} 
+reverse className="hidden md:flex"/>
 </div>
 </div>
 </div>
